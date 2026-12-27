@@ -1,0 +1,128 @@
+# Content of the CV page.
+cv:
+  name: Youngdae Kim
+  email: yk48@illinois.edu
+  address:
+    street: 3216 Newmark Civil Engineering Laboratory, 205 N. Mathews Ave.
+    city: Urbana
+    region: IL
+    postalCode: "61801"
+
+  sections:
+    Education:
+      - institution: University of Illinois Urbana-Champaign
+        location: Urbana, IL
+        studyType: Ph.D. in Civil Engineering (Transportation Engineering)
+        start_date: "2022-08"
+        highlights:
+          - "Advisor: Professor Erol Tutumluer"
+      - institution: University of Illinois Urbana-Champaign
+        location: Urbana, IL
+        studyType: Master of Computer Science (MCS)
+        start_date: "2025-08"
+      - institution: Korea University
+        location: Seoul, Republic of Korea
+        studyType: M.Eng. in Civil, Environmental and Architectural Engineering
+        start_date: "2019-03"
+        end_date: "2021-02"
+        highlights:
+          - "Concentration: Built Environment; Geotechnical Engineering"
+          - "Advisor: Professor Jong-Sub Lee"
+          - "Thesis: Evaluating Natural Frequency of Model Pier with Different Shapes According to Various Ground Conditions"
+      - institution: Korea University
+        location: Seoul, Republic of Korea
+        studyType: B.S. in Civil, Environmental and Architectural Engineering
+        start_date: "2013-03"
+        end_date: "2019-02"
+
+    Experience:
+      - company: University of Illinois Urbana-Champaign
+        position: Bender Element Field Sensors for Long-Term Monitoring of Ballasted Track Condition
+        start_date: "2024-08"
+        end_date: "2026-09"
+        summary: "Sponsor: Federal Railroad Administration (FRA)"
+        highlights:
+          - Established an advanced field sensing technology using bender element (BE) sensors for quantifying stiffness characteristics and evaluating fouling condition of ballast and subballast layers
+      - company: University of Illinois Urbana-Champaign
+        position: Advancing Power Projection through Lines-of-Communication (APPLoC)
+        start_date: "2022-08"
+        end_date: "2026-09"
+        summary: "Sponsor: U.S. Army Engineer Research and Development Center (ERDC)"
+        highlights:
+          - Developed and demonstrated rapid-assessment and repair technologies (for railways, pavements, etc.) and integrated them into new software tools (like JEDI) so the U.S. Army can more effectively maintain, repair, and reconstruct critical infrastructure
+      - company: Korea University
+        position: Numerical Study for Integrity Evaluation of Deteriorated Railroad Bridge Piers
+        date: "2020-11"
+        summary: Jan. 2020 – Nov. 2020
+        highlights:
+          - Simulated scour of bridge piers under rock site conditions to evaluate pier integrity using natural frequency
+      - company: Korea University
+        position: Field Test for Evaluating Necking Defects in Bored Piles Using Electromagnetic Waves
+        date: "2020-10"
+        summary: May 2020 – Oct. 2020
+        highlights:
+          - Installed a measurement system on a rebar cage before inserting it into the borehole
+          - Measured electromagnetic signals using time domain reflectometry (TDR) to evaluate necking defects
+      - company: Korea University
+        position: Experimental Study for Integrity Evaluation of Deteriorated Railroad Bridge Piers
+        start_date: "2019-06"
+        end_date: "2020-01"
+        summary: Jun. 2019 – Jan. 2020
+        highlights:
+          - Investigated the dynamic responses of small-scale piers with different shapes under rock site conditions
+          - Investigated the dynamic responses of small-scale piers under scour conditions in sandy soils
+      - company: Korea University
+        position: Experimental Study on Rock Bolts with Different Grouted Ratios Using Elastic and Electromagnetic Waves
+        date: "2019-10"
+        summary: Jul. 2019 – Oct. 2019
+        highlights:
+          - Identified differences among rock bolts with various grouted ratios over curing time
+      - company: Korea University
+        position: Laboratory Experiments for Evaluating Necking Defects in Bored Piles Embedded in Sandy Soils Using Electromagnetic Waves
+        date: "2019-06"
+        summary: Mar. 2019 – Jun. 2019
+        highlights:
+          - Investigated the applicability of electromagnetic waves for evaluating necking defects in bored piles
+      - company: Korea University
+        position: Effects of Frozen Water Content and Silt Fraction on Unconfined Compressive Behavior of Fill Materials
+        date: "2019-06"
+        summary: Jan. 2019 – Jun. 2019
+        highlights:
+          - Investigated the unconfined compressive behavior of sand–silt mixtures with various frozen water contents and silt fractions
+
+    Honors and Awards:
+      - title: Kwanjeong Study Abroad Scholarship
+        date: "2022-08"
+        awarder: Kwanjeong Educational Foundation
+        summary: Aug. 2022 – Present
+      - title: Peter K. Dai Graduate Fellowship
+        date: "2022-08"
+        awarder: University of Illinois Urbana-Champaign
+        summary: Aug. 2022 – Jul. 2023
+      - title: Teaching Assistant Scholarship
+        date: "2019-09"
+        awarder: Korea University
+      - title: Brain Korea 21 PLUS Scholarship (2 times)
+        date: "2019-03"
+        awarder: Korea University
+        summary: Mar. 2019 – Sep. 2019
+      - title: Korea University Employee Scholarship
+        date: "2018-09"
+        awarder: Korea University
+      - title: Veritas Program Scholarship
+        date: "2018-03"
+        awarder: Korea University
+      - title: KU Alumni Scholarship
+        date: "2018-03"
+        awarder: Korea University
+      - title: Special Scholarships (2 times)
+        date: "2017-09"
+        awarder: Korea University
+      - title: Study Scholarships (4 times)
+        date: "2013-09"
+        awarder: Korea University
+        summary: Sep. 2013 – Sep. 2018
+      - title: National Grants (5 times)
+        date: "2013-03"
+        awarder: Korea University
+        summary: Mar. 2013 – Sep. 2018

@@ -1,0 +1,14 @@
+{%- comment -%}
+  Adds series, volume, issue and page numbers after the journal or proceedings name.
+  al-folio shows only the name and the year by default.
+{%- endcomment -%}
+{%- if entry.type == 'techreport' -%}
+  {%- capture entrytype -%}<em>{{ entry.institution }}</em>, {{ entry.number }}{%- endcapture -%}
+{%- else -%}
+  {%- capture entrytype -%}
+    {{- entrytype | strip -}}
+    {%- if entry.series -%}, <em>{{ entry.series }}</em>{%- endif -%}
+    {%- if entry.volume %}, {{ entry.volume }}{% if entry.number %}({{ entry.number }}){% endif %}{%- endif -%}
+    {%- if entry.pages %}, {{ entry.pages | replace: '--', '–' }}{%- endif -%}
+  {%- endcapture -%}
+{%- endif -%}

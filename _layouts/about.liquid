@@ -1,0 +1,80 @@
+---
+layout: default
+---
+{%- comment -%}
+  Local version of the al-folio about layout.
+  Two fixed columns: name and biography on the left; photo, address and icons on the right.
+  Styles are at the end of _sass/_themes.scss.
+{%- endcomment -%}
+<div class="post">
+  <div class="home-intro">
+    <header class="home-header">
+      <h1 class="post-title">
+        <span class="font-weight-bold">{{ site.first_name }}</span>
+        {{ site.last_name }}
+      </h1>
+      <p class="desc">{{ page.subtitle }}</p>
+    </header>
+
+    <aside class="home-side">
+      {% if page.profile.image %}
+        {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
+        {% assign profile_image_alt = site.first_name | append: ' ' | append: site.last_name %}
+        {% include figure.liquid loading="eager" path=profile_image_path class="home-photo" sizes="240px" alt=profile_image_alt cache_bust=true %}
+      {% endif %}
+      <div class="home-contact">
+        {% if page.profile.more_info %}
+          <div class="home-address">{{ page.profile.more_info }}</div>
+        {% endif %}
+        {% if page.social %}
+          <ul class="home-links">
+            {% assign socials = site.data.socials %}
+            {% if socials.email %}
+              <li>
+                <a href="mailto:{{ socials.email }}"><i class="fa-solid fa-envelope"></i>Email</a>
+              </li>
+            {% endif %}
+            {% if socials.scholar_userid %}
+              <li>
+                <a href="https://scholar.google.com/citations?user={{ socials.scholar_userid }}&hl=en" target="_blank" rel="noopener"
+                  ><i class="ai ai-google-scholar"></i>Google Scholar</a
+                >
+              </li>
+            {% endif %}
+            {% if socials.orcid_id %}
+              <li>
+                <a href="https://orcid.org/{{ socials.orcid_id }}" target="_blank" rel="noopener"><i class="ai ai-orcid"></i>ORCID</a>
+              </li>
+            {% endif %}
+            {% if socials.linkedin_username %}
+              <li>
+                <a href="https://www.linkedin.com/in/{{ socials.linkedin_username }}" target="_blank" rel="noopener"
+                  ><i class="fa-brands fa-linkedin"></i>LinkedIn</a
+                >
+              </li>
+            {% endif %}
+            {% if socials.github_username %}
+              <li>
+                <a href="https://github.com/{{ socials.github_username }}" target="_blank" rel="noopener"
+                  ><i class="fa-brands fa-github"></i>GitHub</a
+                >
+              </li>
+            {% endif %}
+          </ul>
+        {% endif %}
+      </div>
+    </aside>
+
+    <div class="home-bio">{{ content }}</div>
+  </div>
+
+  {% if page.announcements and page.announcements.enabled %}
+    <h2><a href="{{ '/news/' | relative_url }}" style="color: inherit">news</a></h2>
+    {% include news.liquid limit=true %}
+  {% endif %}
+
+  {% if page.selected_papers %}
+    <h2><a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a></h2>
+    {% include selected_papers.liquid %}
+  {% endif %}
+</div>
