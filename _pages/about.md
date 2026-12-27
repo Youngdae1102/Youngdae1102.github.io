@@ -22,7 +22,7 @@ latest_posts:
   enabled: false
 ---
 
-I am a Ph.D. student in the Department of Civil and Environmental Engineering at the University of Illinois Urbana-Champaign (UIUC), advised by Professor Erol Tutumluer. My research area is railway geotechnics, with a focus on the structural condition assessment of railway track substructure.
+I am a Ph.D. candidate in the Department of Civil and Environmental Engineering at the University of Illinois Urbana-Champaign (UIUC), advised by Professor Erol Tutumluer. My research area is railway geotechnics, with a focus on the structural condition assessment of railway track substructure.
 
 My doctoral research develops nondestructive evaluation methods for ballasted track. It uses Falling Weight Deflectometer (FWD) testing to characterize track deflection response, backcalculate substructure layer moduli, and determine track modulus. My research experience also includes ground penetrating radar, dynamic cone penetrometer testing, bender element sensors, and multilayer elastic modeling with KENTRACK.
 
