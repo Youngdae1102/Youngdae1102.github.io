@@ -211,6 +211,11 @@ html[data-theme-setting="light"] {
  * youngdaekim.com layout adjustments
  ******************************************************************************/
 
+// Name in the top menu: first and last name in the same weight.
+.navbar .navbar-brand.title {
+  font-weight: 700 !important;
+}
+
 // About page: two fixed columns. The text never wraps under the photo.
 .home-intro {
   display: grid;
